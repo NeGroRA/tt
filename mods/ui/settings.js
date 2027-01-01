@@ -32,6 +32,17 @@ export default function modernUI(update, parameters) {
         value: zoom
     }));
 
+    const codecMenu = {
+        name: t('settings.whatsNew.codec'),
+        value: null,
+        menuId: 'tt-whats-new-codec',
+        menuHeader: { title: t('settings.whatsNew.codec'), subtitle: t('settings.whatsNew.codecSubtitle') },
+        options: ['any', 'av01', 'vp9', 'avc1'].map((codec) => ({
+            name: t(`settings.whatsNew.codecs.${codec}`),
+            key: 'preferredVideoCodec',
+            value: codec
+        }))
+    };
     const extraMenus = [
         ['lists', extraSwitches(['FocusMode', 'BiggerFocus', 'ThickRing', 'AccentTitles', 'AccentBackground', 'CalmThumbnails', 'VividThumbs', 'SquareThumbs', 'HideDurations', 'TitlesOnly', 'HideShelfTitles', 'HideSearchBar', 'DimSidebar', 'HideLogo', 'HideToasts', 'PerformanceMode'])],
         ['player', extraSwitches(['PlaybackInfo', 'HidePlayerTitle', 'HideRelated', 'HideTimes', 'ThickProgress', 'ClearDock', 'NoGradient', 'Loop'])],
@@ -63,6 +74,7 @@ export default function modernUI(update, parameters) {
                     menuHeader: { title: t('settings.whatsNew.accent'), subtitle: '' },
                     options: accentChoices
                 },
+                codecMenu,
                 ...extraMenus
             ]
         },

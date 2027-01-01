@@ -294,6 +294,14 @@
             "summary": "Otwórz ustawienia TizenTube"
         },
         "whatsNew": {
+            "codec": "Kodek obrazu",
+            "codecSubtitle": "Zmiana działa od następnego filmu",
+            "codecs": {
+                "any": "Automatyczny (zalecany)",
+                "av01": "AV1: nowsze telewizory",
+                "vp9": "VP9: dobry do 4K",
+                "avc1": "H.264: gdy film się przycina"
+            },
             "title": "Co nowego",
             "subtitle": "Włącz lub wyłącz dodane funkcje",
             "accent": "Kolor akcentu",

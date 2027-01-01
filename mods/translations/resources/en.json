@@ -297,6 +297,14 @@
             "summary": "Open TizenTube Settings"
         },
         "whatsNew": {
+            "codec": "Video codec",
+            "codecSubtitle": "Applies from the next video",
+            "codecs": {
+                "any": "Automatic (recommended)",
+                "av01": "AV1: newer TVs",
+                "vp9": "VP9: good for 4K",
+                "avc1": "H.264: if videos stutter"
+            },
             "title": "What's New",
             "subtitle": "Turn the added features on or off",
             "accent": "Accent colour",
