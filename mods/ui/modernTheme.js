@@ -1,4 +1,4 @@
-// Modern look for the browse screens (home, music, subscriptions...).
+// Modern look for the whole interface: video lists, sidebar, player, panels and search.
 // Selectors rely on tag names only, because YouTube's class names are obfuscated and change often.
 
 import { configRead, configChangeEmitter } from '../config.js';
@@ -28,6 +28,11 @@ function buildCss() {
         background-image: none !important;
     }
 
+    /* A faint accent glow keeps the search page from looking empty */
+    body.WEB_PAGE_TYPE_SEARCH #container {
+        background-image: radial-gradient(ellipse 60% 70% at 85% 0%, rgba(${accent}, 0.2), rgba(${accent}, 0)) !important;
+    }
+
     ytlr-guide-response > div:not(:last-child) {
         background-color: ${BACKGROUND} !important;
     }
@@ -38,6 +43,70 @@ function buildCss() {
         border-radius: 0.75rem !important;
         transform: none !important;
         width: 3.5rem !important;
+    }
+
+    ytlr-guide-response.zylon-focus ytlr-guide-entry-renderer > div:first-child > div[class]:not([class=""]) {
+        background-color: rgb(${accent}) !important;
+    }
+
+    /* The account label overlaps the search icon while the sidebar is closed */
+    ytlr-guide-response:not(.zylon-focus) ytlr-guide-entry-renderer > yt-formatted-string {
+        visibility: hidden !important;
+    }
+
+    /* The accent marks the focused control everywhere. YouTube already switches its text to a dark colour. */
+    yt-button-container.zylon-focus,
+    ytlr-button.zylon-focus,
+    #container yt-keyboard-key.zylon-focus {
+        background-color: rgb(${accent}) !important;
+    }
+
+    /* Panels: settings, menus, descriptions */
+    ytlr-overlay-panel-renderer ytlr-compact-link-renderer {
+        background-color: rgba(255, 255, 255, 0.06) !important;
+    }
+
+    yt-overlay-toast-renderer {
+        background-color: #1a1d23 !important;
+    }
+
+    ytlr-overlay-panel-renderer > ytlr-animated-overlay > div:nth-of-type(2) {
+        background-color: #14161b !important;
+    }
+
+    /* Player */
+    ytlr-player-actions-container > div:last-of-type > div {
+        background-color: rgba(255, 255, 255, 0.1) !important;
+    }
+
+    ytlr-watch-default div[idomkey="shadow"] {
+        background-color: rgba(0, 0, 0, 0) !important;
+        background-image: linear-gradient(to bottom, rgba(6, 7, 9, 0.78) 0%, rgba(6, 7, 9, 0.12) 34%, rgba(6, 7, 9, 0.2) 50%, rgba(6, 7, 9, 0.94) 92%) !important;
+    }
+
+    ytlr-progress-bar div[idomkey="slider"] {
+        background-color: rgba(255, 255, 255, 0.24) !important;
+    }
+
+    ytlr-progress-bar div[idomkey="slider"] > div:nth-of-type(1) {
+        background-color: rgba(255, 255, 255, 0.26) !important;
+    }
+
+    ytlr-progress-bar div[idomkey="slider"] > div:nth-of-type(2) {
+        background-color: rgb(${accent}) !important;
+    }
+
+    /* Search keyboard */
+    yt-keyboard-key {
+        border-radius: 0.5rem !important;
+    }
+
+    yt-keyboard-key-list yt-keyboard-key-container:not(.zylon-focus) > yt-keyboard-key:not(.zylon-focus) {
+        background-color: rgba(255, 255, 255, 0.08) !important;
+    }
+
+    ytlr-search-container ytlr-text-box {
+        background-color: rgba(255, 255, 255, 0.08) !important;
     }
 
     /* Focused video: slimmer ring, detached from the thumbnail */
