@@ -22,7 +22,7 @@ export default function modernUI(update, parameters) {
         key: 'modernThemeAccent',
         value: accent
     }));
-    const extraSwitches = ['FocusMode', 'CalmThumbnails', 'HideLogo', 'ThickRing', 'HidePlayerTitle', 'NightFilter', 'PerformanceMode', 'Loop'].map((name) => ({
+    const extraSwitches = (names) => names.map((name) => ({
         name: t(`settings.options.uiSettings.options.extras.options.${name}`),
         value: `extra${name}`
     }));
@@ -30,6 +30,18 @@ export default function modernUI(update, parameters) {
         name: t(`settings.options.uiSettings.options.extras.options.zoom${zoom}`),
         key: 'extraZoom',
         value: zoom
+    }));
+
+    const extraMenus = [
+        ['lists', extraSwitches(['FocusMode', 'BiggerFocus', 'ThickRing', 'AccentTitles', 'AccentBackground', 'CalmThumbnails', 'VividThumbs', 'SquareThumbs', 'HideDurations', 'TitlesOnly', 'HideShelfTitles', 'HideSearchBar', 'DimSidebar', 'HideLogo', 'HideToasts', 'PerformanceMode'])],
+        ['player', extraSwitches(['HidePlayerTitle', 'HideRelated', 'HideTimes', 'ThickProgress', 'ClearDock', 'NoGradient', 'Loop'])],
+        ['picture', [...extraSwitches(['NightFilter', 'DarkScreen', 'VividVideo', 'MirrorVideo', 'QuietMode']), ...zoomChoices]]
+    ].map(([id, options]) => ({
+        name: t(`settings.whatsNew.${id}`),
+        value: null,
+        menuId: `tt-extras-${id}`,
+        menuHeader: { title: t(`settings.whatsNew.${id}`), subtitle: '' },
+        options
     }));
 
     const settings = [
@@ -51,14 +63,7 @@ export default function modernUI(update, parameters) {
                     menuHeader: { title: t('settings.whatsNew.accent'), subtitle: '' },
                     options: accentChoices
                 },
-                ...extraSwitches,
-                {
-                    name: t('settings.whatsNew.zoom'),
-                    value: null,
-                    menuId: 'tt-whats-new-zoom',
-                    menuHeader: { title: t('settings.whatsNew.zoom'), subtitle: '' },
-                    options: zoomChoices
-                }
+                ...extraMenus
             ]
         },
         {
@@ -829,8 +834,7 @@ export default function modernUI(update, parameters) {
                         subtitle: t('settings.options.uiSettings.options.extras.subtitle')
                     },
                     options: [
-                        ...extraSwitches,
-                        ...zoomChoices
+                        ...extraMenus
                     ]
                 },
                 {
