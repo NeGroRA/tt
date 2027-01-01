@@ -34,7 +34,7 @@ export default function modernUI(update, parameters) {
 
     const extraMenus = [
         ['lists', extraSwitches(['FocusMode', 'BiggerFocus', 'ThickRing', 'AccentTitles', 'AccentBackground', 'CalmThumbnails', 'VividThumbs', 'SquareThumbs', 'HideDurations', 'TitlesOnly', 'HideShelfTitles', 'HideSearchBar', 'DimSidebar', 'HideLogo', 'HideToasts', 'PerformanceMode'])],
-        ['player', extraSwitches(['HidePlayerTitle', 'HideRelated', 'HideTimes', 'ThickProgress', 'ClearDock', 'NoGradient', 'Loop'])],
+        ['player', extraSwitches(['PlaybackInfo', 'HidePlayerTitle', 'HideRelated', 'HideTimes', 'ThickProgress', 'ClearDock', 'NoGradient', 'Loop'])],
         ['picture', [...extraSwitches(['NightFilter', 'DarkScreen', 'VividVideo', 'MirrorVideo', 'QuietMode']), ...zoomChoices]]
     ].map(([id, options]) => ({
         name: t(`settings.whatsNew.${id}`),

@@ -226,6 +226,7 @@
                             "NightFilter": "Warm night filter",
                             "PerformanceMode": "Performance mode (fewer effects)",
                             "Loop": "Loop the current video",
+                            "PlaybackInfo": "Playback and codec information",
                             "SquareThumbs": "Square thumbnail corners",
                             "HideDurations": "Hide times on thumbnails",
                             "TitlesOnly": "Show video titles only",
@@ -340,6 +341,15 @@
         }
     },
     "player": {
+        "info": {
+            "video": "Video codec",
+            "audio": "Audio codec",
+            "quality": "Quality",
+            "color": "Colour",
+            "dropped": "Dropped frames",
+            "buffer": "Buffer",
+            "supported": "This device supports"
+        },
         "playbackSpeed": {
             "title": "Playback Speed",
             "button": "Speed Controls",

@@ -209,6 +209,7 @@
                             "NightFilter": "Ciepły filtr nocny",
                             "PerformanceMode": "Tryb wydajności (mniej efektów)",
                             "Loop": "Zapętlaj bieżący film",
+                            "PlaybackInfo": "Informacje o odtwarzaniu i kodekach",
                             "SquareThumbs": "Kwadratowe rogi miniatur",
                             "HideDurations": "Ukryj czas na miniaturach",
                             "TitlesOnly": "Pokazuj tylko tytuły filmów",
@@ -337,6 +338,15 @@
         }
     },
     "player": {
+        "info": {
+            "video": "Kodek obrazu",
+            "audio": "Kodek dźwięku",
+            "quality": "Jakość",
+            "color": "Kolory",
+            "dropped": "Zgubione klatki",
+            "buffer": "Bufor",
+            "supported": "Ten telewizor obsługuje"
+        },
         "playbackSpeed": {
             "title": "Szybkość odtwarzania",
             "button": "Szybkość",

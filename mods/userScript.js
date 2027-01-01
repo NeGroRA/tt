@@ -15,6 +15,7 @@ import "./ui/speedUI.js";
 import "./ui/theme.js";
 import "./ui/modernTheme.js";
 import "./ui/extras.js";
+import "./ui/playbackInfo.js";
 import "./ui/settings.js";
 import "./ui/disableWhosWatching.js";
 import "./features/moreSubtitles.js";
