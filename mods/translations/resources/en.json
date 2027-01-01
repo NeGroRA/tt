@@ -200,7 +200,7 @@
                     },
                     "modernTheme": {
                         "title": "Modern Look",
-                        "subtitle": "Changes the look of the home screen and other video lists",
+                        "subtitle": "Changes the look of the whole app, including the player",
                         "options": {
                             "enable": "Enable modern look",
                             "glow": "Glow in the colour of the selected video",

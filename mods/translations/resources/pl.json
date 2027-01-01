@@ -183,7 +183,7 @@
                     },
                     "modernTheme": {
                         "title": "Nowoczesny wygląd",
-                        "subtitle": "Zmienia wygląd ekranu głównego i innych list filmów",
+                        "subtitle": "Zmienia wygląd całej aplikacji, także odtwarzacza",
                         "options": {
                             "enable": "Włącz nowoczesny wygląd",
                             "glow": "Poświata w kolorze wybranego filmu",

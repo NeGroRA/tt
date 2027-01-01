@@ -75,17 +75,26 @@ function buildCss() {
     }
 
     /* Player */
-    ytlr-player-actions-container > div:last-of-type > div {
-        background-color: rgba(255, 255, 255, 0.1) !important;
-    }
-
     ytlr-watch-default div[idomkey="shadow"] {
         background-color: rgba(0, 0, 0, 0) !important;
-        background-image: linear-gradient(to bottom, rgba(6, 7, 9, 0.78) 0%, rgba(6, 7, 9, 0.12) 34%, rgba(6, 7, 9, 0.2) 50%, rgba(6, 7, 9, 0.94) 92%) !important;
+        background-image: linear-gradient(to bottom, rgba(6, 7, 9, 0) 0%, rgba(6, 7, 9, 0) 26%, rgba(6, 7, 9, 0.72) 58%, rgba(6, 7, 9, 0.97) 88%) !important;
     }
 
+    /* The title sits right above the progress bar and grows upwards */
+    ytlr-watch-metadata[idomkey="metadata"] {
+        position: absolute !important;
+        top: 26.625rem !important;
+        transform: translateY(-100%);
+    }
+
+    ytlr-video-title-tray yt-formatted-string {
+        font-weight: 800 !important;
+        letter-spacing: -0.01em;
+    }
+
+    /* Progress bar */
     ytlr-progress-bar div[idomkey="slider"] {
-        background-color: rgba(255, 255, 255, 0.24) !important;
+        background-color: rgba(255, 255, 255, 0.22) !important;
     }
 
     ytlr-progress-bar div[idomkey="slider"] > div:nth-of-type(1) {
@@ -94,6 +103,47 @@ function buildCss() {
 
     ytlr-progress-bar div[idomkey="slider"] > div:nth-of-type(2) {
         background-color: rgb(${accent}) !important;
+        background-image: none !important;
+        box-shadow: 0 0 1rem rgba(${accent}, 0.75);
+    }
+
+    ytlr-progress-bar span[idomkey="elapsedTime"],
+    ytlr-progress-bar span[idomkey="duration"] {
+        color: #f3f1ec !important;
+        font-weight: 600 !important;
+    }
+
+    /* All buttons share one floating dock */
+    ytlr-player-actions-container::before {
+        content: "";
+        position: absolute;
+        top: -0.375rem;
+        bottom: -0.375rem;
+        left: -0.75rem;
+        right: -0.75rem;
+        border-radius: 2.5rem;
+        background-color: rgba(24, 27, 34, 0.78);
+        box-shadow: inset 0 0 0 0.0625rem rgba(255, 255, 255, 0.1), 0 0.75rem 2rem rgba(0, 0, 0, 0.45);
+    }
+
+    ytlr-player-actions-container > div {
+        position: relative;
+    }
+
+    ytlr-player-actions-container > div:last-of-type > div,
+    ytlr-player-actions-container yt-button-container:not(.zylon-focus) {
+        background-color: rgba(0, 0, 0, 0) !important;
+        box-shadow: none !important;
+        border-color: rgba(0, 0, 0, 0) !important;
+    }
+
+    ytlr-player-actions-container yt-button-container.zylon-focus {
+        box-shadow: 0 0 1.5rem rgba(${accent}, 0.55) !important;
+    }
+
+    /* Play stays the anchor of the dock even when another button is focused */
+    ytlr-player-actions-container ytlr-button-renderer[idomkey="playPause"] yt-button-container:not(.zylon-focus) {
+        background-color: rgba(255, 255, 255, 0.14) !important;
     }
 
     /* Search keyboard */
