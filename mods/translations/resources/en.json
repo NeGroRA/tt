@@ -277,14 +277,9 @@
         },
         "whatsNew": {
             "title": "What's New",
-            "subtitle": "Features added in this version",
-            "content": {
-                "1": "LOOK (User Interface Settings → Modern Look)",
-                "2": "• New look for lists, sidebar, settings and search\n• New player with a floating button dock\n• Glow in the colour of the selected video\n• 8 accent colours: coral, blue, lime, violet, pink, gold, mint, white",
-                "3": "EXTRAS (User Interface Settings → Extras)",
-                "4": "• Dim the other videos\n• Grey thumbnails until selected\n• Hide the YouTube logo\n• Thick coloured selection ring\n• Hide the title in the player",
-                "5": "• Warm night filter\n• Performance mode\n• Loop the current video\n• Picture zoom: 115% or 133%"
-            }
+            "subtitle": "Turn the added features on or off",
+            "accent": "Accent colour",
+            "zoom": "Picture zoom"
         },
         "supportTT": {
             "title": "Support TizenTube",

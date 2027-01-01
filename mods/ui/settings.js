@@ -7,18 +7,59 @@ import resolveCommand from '../resolveCommand.js';
 const qrcodes = {};
 
 export default function modernUI(update, parameters) {
+    const themeSwitches = [
+        {
+            name: t('settings.options.uiSettings.options.modernTheme.options.enable'),
+            value: 'enableModernTheme'
+        },
+        {
+            name: t('settings.options.uiSettings.options.modernTheme.options.glow'),
+            value: 'enableModernThemeGlow'
+        }
+    ];
+    const accentChoices = ['coral', 'blue', 'lime', 'violet', 'pink', 'gold', 'mint', 'white'].map((accent) => ({
+        name: t(`settings.options.uiSettings.options.modernTheme.options.${accent}`),
+        key: 'modernThemeAccent',
+        value: accent
+    }));
+    const extraSwitches = ['FocusMode', 'CalmThumbnails', 'HideLogo', 'ThickRing', 'HidePlayerTitle', 'NightFilter', 'PerformanceMode', 'Loop'].map((name) => ({
+        name: t(`settings.options.uiSettings.options.extras.options.${name}`),
+        value: `extra${name}`
+    }));
+    const zoomChoices = ['100', '115', '133'].map((zoom) => ({
+        name: t(`settings.options.uiSettings.options.extras.options.zoom${zoom}`),
+        key: 'extraZoom',
+        value: zoom
+    }));
+
     const settings = [
         {
             name: t('settings.whatsNew.title'),
             icon: 'INFO',
             value: null,
-            options: {
+            menuId: 'tt-whats-new',
+            menuHeader: {
                 title: t('settings.whatsNew.title'),
-                subtitle: t('settings.whatsNew.subtitle'),
-                content: scrollPaneRenderer(
-                    ['1', '2', '3', '4', '5'].map((part) => overlayMessageRenderer(t(`settings.whatsNew.content.${part}`)))
-                )
-            }
+                subtitle: t('settings.whatsNew.subtitle')
+            },
+            options: [
+                ...themeSwitches,
+                {
+                    name: t('settings.whatsNew.accent'),
+                    value: null,
+                    menuId: 'tt-whats-new-accent',
+                    menuHeader: { title: t('settings.whatsNew.accent'), subtitle: '' },
+                    options: accentChoices
+                },
+                ...extraSwitches,
+                {
+                    name: t('settings.whatsNew.zoom'),
+                    value: null,
+                    menuId: 'tt-whats-new-zoom',
+                    menuHeader: { title: t('settings.whatsNew.zoom'), subtitle: '' },
+                    options: zoomChoices
+                }
+            ]
         },
         {
             name: t('settings.supportTT.title'),
@@ -775,19 +816,8 @@ export default function modernUI(update, parameters) {
                         subtitle: t('settings.options.uiSettings.options.modernTheme.subtitle')
                     },
                     options: [
-                        {
-                            name: t('settings.options.uiSettings.options.modernTheme.options.enable'),
-                            value: 'enableModernTheme'
-                        },
-                        {
-                            name: t('settings.options.uiSettings.options.modernTheme.options.glow'),
-                            value: 'enableModernThemeGlow'
-                        },
-                        ...['coral', 'blue', 'lime', 'violet', 'pink', 'gold', 'mint', 'white'].map((accent) => ({
-                            name: t(`settings.options.uiSettings.options.modernTheme.options.${accent}`),
-                            key: 'modernThemeAccent',
-                            value: accent
-                        }))
+                        ...themeSwitches,
+                        ...accentChoices
                     ]
                 },
                 {
@@ -799,15 +829,8 @@ export default function modernUI(update, parameters) {
                         subtitle: t('settings.options.uiSettings.options.extras.subtitle')
                     },
                     options: [
-                        ...['FocusMode', 'CalmThumbnails', 'HideLogo', 'ThickRing', 'HidePlayerTitle', 'NightFilter', 'PerformanceMode', 'Loop'].map((name) => ({
-                            name: t(`settings.options.uiSettings.options.extras.options.${name}`),
-                            value: `extra${name}`
-                        })),
-                        ...['100', '115', '133'].map((zoom) => ({
-                            name: t(`settings.options.uiSettings.options.extras.options.zoom${zoom}`),
-                            key: 'extraZoom',
-                            value: zoom
-                        }))
+                        ...extraSwitches,
+                        ...zoomChoices
                     ]
                 },
                 {
