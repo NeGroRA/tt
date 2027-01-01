@@ -206,7 +206,29 @@
                             "glow": "Glow in the colour of the selected video",
                             "coral": "Accent: coral",
                             "blue": "Accent: blue",
-                            "lime": "Accent: lime"
+                            "lime": "Accent: lime",
+                            "violet": "Accent: violet",
+                            "pink": "Accent: pink",
+                            "gold": "Accent: gold",
+                            "mint": "Accent: mint",
+                            "white": "Accent: white"
+                        }
+                    },
+                    "extras": {
+                        "title": "Extras",
+                        "subtitle": "Optional additions, all off by default",
+                        "options": {
+                            "FocusMode": "Dim the other videos",
+                            "CalmThumbnails": "Grey thumbnails until selected",
+                            "HideLogo": "Hide the YouTube logo",
+                            "ThickRing": "Thick coloured selection ring",
+                            "HidePlayerTitle": "Hide the title in the player",
+                            "NightFilter": "Warm night filter",
+                            "PerformanceMode": "Performance mode (fewer effects)",
+                            "Loop": "Loop the current video",
+                            "zoom100": "Picture: normal",
+                            "zoom115": "Picture: zoom 115%",
+                            "zoom133": "Picture: zoom 133% (removes bars)"
                         }
                     },
                     "disableEnlargingThumbnails": "Disable Enlarged Thumbnails",

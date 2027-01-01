@@ -189,7 +189,29 @@
                             "glow": "Poświata w kolorze wybranego filmu",
                             "coral": "Akcent: koral",
                             "blue": "Akcent: błękit",
-                            "lime": "Akcent: limonka"
+                            "lime": "Akcent: limonka",
+                            "violet": "Akcent: fiolet",
+                            "pink": "Akcent: róż",
+                            "gold": "Akcent: złoto",
+                            "mint": "Akcent: mięta",
+                            "white": "Akcent: biel"
+                        }
+                    },
+                    "extras": {
+                        "title": "Dodatki",
+                        "subtitle": "Dodatkowe opcje, domyślnie wyłączone",
+                        "options": {
+                            "FocusMode": "Przyciemnij pozostałe filmy",
+                            "CalmThumbnails": "Szare miniatury do czasu wybrania",
+                            "HideLogo": "Ukryj logo YouTube",
+                            "ThickRing": "Gruba kolorowa ramka wyboru",
+                            "HidePlayerTitle": "Ukryj tytuł w odtwarzaczu",
+                            "NightFilter": "Ciepły filtr nocny",
+                            "PerformanceMode": "Tryb wydajności (mniej efektów)",
+                            "Loop": "Zapętlaj bieżący film",
+                            "zoom100": "Obraz: normalny",
+                            "zoom115": "Obraz: powiększenie 115%",
+                            "zoom133": "Obraz: powiększenie 133% (usuwa pasy)"
                         }
                     },
                     "disableEnlargingThumbnails": "Wyłącz powiększone miniaturki",

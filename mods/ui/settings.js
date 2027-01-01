@@ -771,10 +771,30 @@ export default function modernUI(update, parameters) {
                             name: t('settings.options.uiSettings.options.modernTheme.options.glow'),
                             value: 'enableModernThemeGlow'
                         },
-                        ...['coral', 'blue', 'lime'].map((accent) => ({
+                        ...['coral', 'blue', 'lime', 'violet', 'pink', 'gold', 'mint', 'white'].map((accent) => ({
                             name: t(`settings.options.uiSettings.options.modernTheme.options.${accent}`),
                             key: 'modernThemeAccent',
                             value: accent
+                        }))
+                    ]
+                },
+                {
+                    name: t('settings.options.uiSettings.options.extras.title'),
+                    value: null,
+                    menuId: 'tt-extras-settings',
+                    menuHeader: {
+                        title: t('settings.options.uiSettings.options.extras.title'),
+                        subtitle: t('settings.options.uiSettings.options.extras.subtitle')
+                    },
+                    options: [
+                        ...['FocusMode', 'CalmThumbnails', 'HideLogo', 'ThickRing', 'HidePlayerTitle', 'NightFilter', 'PerformanceMode', 'Loop'].map((name) => ({
+                            name: t(`settings.options.uiSettings.options.extras.options.${name}`),
+                            value: `extra${name}`
+                        })),
+                        ...['100', '115', '133'].map((zoom) => ({
+                            name: t(`settings.options.uiSettings.options.extras.options.zoom${zoom}`),
+                            key: 'extraZoom',
+                            value: zoom
                         }))
                     ]
                 },

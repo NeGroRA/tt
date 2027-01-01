@@ -7,7 +7,12 @@ const BACKGROUND = '#0b0c0f';
 const ACCENTS = {
     coral: '255, 107, 74',
     blue: '88, 182, 255',
-    lime: '185, 227, 75'
+    lime: '185, 227, 75',
+    violet: '176, 140, 255',
+    pink: '255, 122, 182',
+    gold: '255, 196, 77',
+    mint: '94, 226, 178',
+    white: '241, 241, 241'
 };
 const CONFIG_KEYS = ['enableModernTheme', 'enableModernThemeGlow', 'modernThemeAccent'];
 
@@ -15,8 +20,12 @@ const style = document.createElement('style');
 let lastThumbnail = null;
 let glowTimeout = null;
 
+export function getAccent() {
+    return ACCENTS[configRead('modernThemeAccent')] || ACCENTS.coral;
+}
+
 function buildCss() {
-    const accent = ACCENTS[configRead('modernThemeAccent')] || ACCENTS.coral;
+    const accent = getAccent();
     return `
     #container {
         background-color: ${BACKGROUND} !important;
