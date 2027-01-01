@@ -9,6 +9,18 @@ const qrcodes = {};
 export default function modernUI(update, parameters) {
     const settings = [
         {
+            name: t('settings.whatsNew.title'),
+            icon: 'INFO',
+            value: null,
+            options: {
+                title: t('settings.whatsNew.title'),
+                subtitle: t('settings.whatsNew.subtitle'),
+                content: scrollPaneRenderer(
+                    ['1', '2', '3', '4', '5'].map((part) => overlayMessageRenderer(t(`settings.whatsNew.content.${part}`)))
+                )
+            }
+        },
+        {
             name: t('settings.supportTT.title'),
             icon: 'MONEY_HEART',
             value: null,

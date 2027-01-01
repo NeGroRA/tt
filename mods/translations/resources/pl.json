@@ -272,6 +272,17 @@
             "madeByText": "Stworzony przez Reisa Cana „reisxd” z ❤️",
             "summary": "Otwórz ustawienia TizenTube"
         },
+        "whatsNew": {
+            "title": "Co nowego",
+            "subtitle": "Funkcje dodane w tej wersji",
+            "content": {
+                "1": "WYGLĄD (Interfejs użytkownika → Nowoczesny wygląd)",
+                "2": "• Nowy wygląd list, menu, ustawień i wyszukiwarki\n• Nowy odtwarzacz z pływającą belką przycisków\n• Poświata w kolorze wybranego filmu\n• 8 kolorów akcentu: koral, błękit, limonka, fiolet, róż, złoto, mięta, biel",
+                "3": "DODATKI (Interfejs użytkownika → Dodatki)",
+                "4": "• Przyciemnianie pozostałych filmów\n• Szare miniatury do czasu wybrania\n• Ukrywanie logo YouTube\n• Gruba kolorowa ramka wyboru\n• Ukrywanie tytułu w odtwarzaczu",
+                "5": "• Ciepły filtr nocny\n• Tryb wydajności\n• Zapętlanie bieżącego filmu\n• Powiększenie obrazu: 115% lub 133%"
+            }
+        },
         "supportTT": {
             "title": "Wesprzyj TizenTube",
             "subtitle": "❤️ Okaż wsparcie rozwojowi TizenTube",
